@@ -64,7 +64,7 @@ function monthlyPlan() {
     <p role="status" ${planMessage ? '' : 'hidden'}>${esc(planMessage)}</p>
   `) + box('每日任务清单', `
     <p>${planDayTitle.format(selectedPlanDate)}</p>
-    ${tasksHTML(selected) || '<p class="muted">当天还没有任务。</p>'}
+    ${tasksHTML(selected) || '<p class="muted plan-empty"><img src="reading-monkey.webp" alt="" width="48" height="48">当天还没有任务。</p>'}
     <form id="newtask" class="actions">
       <input required name="task" aria-label="任务名称" placeholder="新增任务">
       <label>预计分钟 <input required name="minutes" type="number" min="1" max="1440" value="15" style="width:5rem"></label>
