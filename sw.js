@@ -1,8 +1,8 @@
 const scope = new URL(self.registration.scope);
 const prefix = 'scholar-hub:' + scope.pathname + ':';
-const cacheName = prefix + '3061b3e6e3da2aaa';
+const cacheName = prefix + '067a544ee8afb667';
 const files = [
-  'index.html', 'style.css', 'concepts.js', 'politics.js', 'weight.js', 'ielts.js', 'app.js', 'updates.js', 'pwa.js',
+  'index.html', 'style.css', 'concepts.js', 'politics.js', 'weight.js', 'ielts.js', 'plans.js', 'app.js', 'updates.js', 'pwa.js',
   'manifest.webmanifest', 'icon-192.png', 'icon-512.png'
 ];
 const assets = new Set(files.map(file => new URL(file, scope).href));

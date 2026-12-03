@@ -3,3 +3,18 @@
 #concept-reader{scroll-margin-top:12px}#concept-reader>p,.scholar p{line-height:1.9;max-width:76ch}#concept-reader>h3{margin-top:24px}.scholar{margin:12px 0;padding:15px 19px;border-left:3px solid #77967c;background:#f5f8f3}.scholar a{overflow-wrap:anywhere}.scholar small{display:inline-block}
 
 .weight-edit-date{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.plan-toolbar{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.plan-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.375rem;margin:1rem 0}
+.plan-weekday{text-align:center;font-size:.875rem}
+.plan-calendar .plan-day{min-width:0;min-height:4.5rem;display:flex;flex-wrap:wrap;align-content:flex-start;align-items:center;justify-content:space-between;gap:.15rem;padding:.4rem;text-align:left}
+.plan-calendar .plan-day[aria-pressed="true"]{background:#dcebdc;outline:2px solid #37664c;outline-offset:-2px}
+.plan-date-number{font-weight:700}
+.plan-day[aria-current="date"] .plan-date-number{text-decoration:underline;text-underline-offset:.2rem}
+.plan-day-count{font-size:.8rem;white-space:nowrap}
+.plan-day-task{width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:.8rem}
+@media(max-width:620px){
+  .plan-calendar{gap:.2rem}
+  .plan-calendar .plan-day{min-height:3rem;flex-direction:column;align-items:center;justify-content:flex-start;padding:.15rem}
+  .plan-day-task{display:none}
+}
